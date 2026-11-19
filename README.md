@@ -133,12 +133,6 @@ Working on real-world software applications across multiple business domains.
 
 ---
 
-## 👀 Profile Visitors
-
-![Profile Views](https://komarev.com/ghpvc/?username=sandycommit&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge)
-
----
-
 ### 🚀 Building. Learning. Innovating.
 
 Always exploring new technologies, solving problems, and turning ideas into impactful software.
